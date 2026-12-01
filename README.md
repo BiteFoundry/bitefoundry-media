@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Moved to [BiteFoundry/bitefoundry-kit](https://github.com/BiteFoundry/bitefoundry-kit)** (archived read-only to preserve historical Cargo.lock commit SHA reproducibility).
+
 # bitefoundry-media
 
 Shared terminal image preview engine for BiteFoundry Rust TUI & CLI apps (`obsidian`, `atlassian`, `teams`, `outlook`, `onenote`, `sharepoint`, `notion`).
